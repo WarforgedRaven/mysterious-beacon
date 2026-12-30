@@ -1,0 +1,12 @@
+{
+    "name": "myterious-beacon",
+    "version": "0.1.1",
+    "title": "A mysterious beacon",
+    "description": "How the fuck did Meridia's beacon make it into Factorio?",
+    "author": "Warforged_raven",
+    "factorio_version": "2.1",
+    "dependencies": [
+        "base",
+        "space-age"
+    ]
+}
