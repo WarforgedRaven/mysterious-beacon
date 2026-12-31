@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.1.2
+Date: 2026-12-31
+  Changes:
+    - Every minute all placed beacon are deleted and a new one is spawned
+    - Multiple sounds are played
+    - Spoils into nothing
+---------------------------------------------------------------------------------------------------
 Version: 0.1.1
 Date: 2026-12-30
   Changes:
