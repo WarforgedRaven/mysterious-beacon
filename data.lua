@@ -18,7 +18,7 @@ local physical_beacon = {
 	hidden_in_factoriopedia = true,
 	build_grid_size = 2,
 	flags = { "placeable-neutral", "hide-alt-info", "not-flammable", "no-logistic-connection" },
-	mined_sound = { filename = "__mysterious-beacon__/sounds/touched.ogg", volume = 4 },
+	mined_sound = { filename = "__mysterious-beacon__/sounds/touched.ogg", volume = 8 },
 	open_sound = { filename = "__mysterious-beacon__/sounds/choir.ogg", volume = 0.75 },
 	base_picture = {
 		filename = "__mysterious-beacon__/graphics/entity/beacon.png",
@@ -27,7 +27,7 @@ local physical_beacon = {
 		frame_count = 16,
 		line_length = 4,
 		scale = 0.25,
-		animation_speed = 0.25,
+		animation_speed = 0.1,
 	},
 }
 
@@ -37,6 +37,11 @@ local inventory_beacon = {
 	stack_size = 1,
 	icon = "__mysterious-beacon__/graphics/icons/beacon-icon.png",
 	icon_size = 256,
+	spoil_ticks = 3600,
+	spoil_result = nil,
+	hidden = true,
+	hidden_in_factoriopedia = true,
+	pick_sound = { filename = "__mysterious-beacon__/sounds/touched.ogg", volume = 4 },
 }
 
 data.extend({ physical_beacon, inventory_beacon })

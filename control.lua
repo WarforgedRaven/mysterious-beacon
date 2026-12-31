@@ -5,7 +5,7 @@ function destroy_existing_beacons(surface)
 	end
 end
 
-function spawn_beacon(player, surface)
+function spawn_beacon_entity(player, surface)
 	local not_so_far_position = {
 		x = player.position.x + math.random(-50, 50),
 		y = player.position.y + math.random(-50, 50),
@@ -26,6 +26,21 @@ script.on_nth_tick(3600, function()
 		local random_player = players[math.random(#players)]
 		local surface = random_player.surface
 		destroy_existing_beacons(surface)
-		spawn_beacon(random_player, surface)
+		spawn_beacon_entity(random_player, surface)
+	end
+end)
+
+script.on_event(defines.events.on_gui_opened, function(event)
+	if event.gui_type == 1 then
+		local inventory = event.entity.get_output_inventory()
+		local chance = math.random(1, 100)
+		if
+			chance > 95
+			and inventory
+			and inventory.get_item_count({ name = "mysterious-beacon-item" }) < 1
+			and inventory.can_insert({ name = "mysterious-beacon-item" })
+		then
+			inventory.insert({ name = "mysterious-beacon-item" })
+		end
 	end
 end)
